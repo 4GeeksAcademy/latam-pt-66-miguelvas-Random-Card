@@ -1,5 +1,26 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    height: 100vh;
+    background: rgb(64, 137, 65);
+}
+
+.card-number{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.palo{
+    font-size: 3rem;
+}
+
+.card-number.align-self-end{
+    transform: rotate(180deg);
+    transform-origin: center;
 }
